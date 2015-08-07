@@ -9,7 +9,7 @@
 
 [Critical Making: DIY book project](http://conceptlab.com/criticalmaking/)
 
-[Making Critical Making](CriticalMaking2012Hertz-Introduction-pp01to10-Hertz-MakingCriticalMaking.pdf) _read **by** Friday 7th_
+[Making Critical Making](http://conceptlab.com/criticalmaking/PDFs/CriticalMaking2012Hertz-Introduction-pp01to10-Hertz-MakingCriticalMaking.pdf) _read **by** Friday 7th_
 
 [The Google Ngram Viewer](https://books.google.com/ngrams)
 
